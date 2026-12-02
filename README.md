@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/multipoint-eliashberg-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24374032>
+
 # A √(377/250)/(2π) moment-norm ceiling for causal multichannel Eliashberg branches
 
 This paper bounds the linear pairing-onset temperature of a reciprocal reduced Eliashberg model. Under the stated branch and kernel hypotheses, its proved coefficient is $C_{21}=\sqrt{377/250}/(2\pi)$, improving the first-frequency coefficient $C_1=\sqrt{413/250}/(2\pi)$. Two independent exact rational coverings certify the finite inequality behind the proof, while finite normal solves remain numerical evidence only. The coupled optimum and a full shifted-versus-centered comparison remain open; no material measurement or general thermodynamic transition is claimed.
