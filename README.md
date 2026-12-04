@@ -1,5 +1,7 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
+
 Zenodo: <https://doi.org/10.5281/zenodo.24374032>
 
 # A √(377/250)/(2π) moment-norm ceiling for causal multichannel Eliashberg branches
