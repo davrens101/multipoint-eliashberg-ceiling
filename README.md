@@ -1,4 +1,6 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/multipoint-eliashberg-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24374032>
 
@@ -22,9 +24,9 @@ Here $T$ is temperature, $T_{\rm lin}$ is the linear pairing-onset temperature, 
 
 [Download the manuscript PDF](paper/main.pdf) (9 pages; 154,146 bytes; SHA-256 `0555f39014fac1515280c6b38ba36b0ad3486df071ca27c41127c3a9abdf3f74`). See [BUILD.txt](BUILD.txt) for the pinned build command.
 
-Research record: [A √(377/250)/(2π) moment-norm ceiling for causal multichannel Eliashberg branches](https://supermatics.io/research/multipoint-eliashberg-ceiling).
+Research record: [A √(377/250)/(2π) moment-norm ceiling for causal multichannel Eliashberg branches](https://doi.org/10.5281/zenodo.24374032).
 
-`paper/main.tex` and `paper/refs.bib` are the source of the preprint. The paper is [10.5281/zenodo.24374032](https://doi.org/10.5281/zenodo.24374032), with [replay supplement 10.5281/zenodo.24374034](https://doi.org/10.5281/zenodo.24374034) and this [source repository](https://github.com/SuperMatics-Inc/multipoint-eliashberg-ceiling). It strengthens the published predecessor [10.5281/zenodo.24372930](https://doi.org/10.5281/zenodo.24372930) and relies on the sharp scalar result of the finite-band companion [preprint](https://doi.org/10.5281/zenodo.24364879) and its [supplement](https://doi.org/10.5281/zenodo.24364881). The preprint has not been peer reviewed.
+`paper/main.tex` and `paper/refs.bib` are the source of the preprint. The paper is [10.5281/zenodo.24374032](https://doi.org/10.5281/zenodo.24374032), with [replay supplement 10.5281/zenodo.24374034](https://doi.org/10.5281/zenodo.24374034) and this [source repository](https://github.com/davrens101/multipoint-eliashberg-ceiling). It strengthens the published predecessor [10.5281/zenodo.24372930](https://doi.org/10.5281/zenodo.24372930) and relies on the sharp scalar result of the finite-band companion [preprint](https://doi.org/10.5281/zenodo.24364879) and its [supplement](https://doi.org/10.5281/zenodo.24364881). The preprint has not been peer reviewed.
 
 ## Result and its labels
 
