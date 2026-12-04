@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24374032>
-
 # A √(377/250)/(2π) moment-norm ceiling for causal multichannel Eliashberg branches
+
+Inspect finite rational certificates for a moment-norm ceiling on the causal multichannel Eliashberg pairing onset.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Portable replay and mutant checks](#replay)
+
 
 This paper bounds the linear pairing-onset temperature of a reciprocal reduced Eliashberg model. Under the stated branch and kernel hypotheses, its proved coefficient is $C_{21}=\sqrt{377/250}/(2\pi)$, improving the first-frequency coefficient $C_1=\sqrt{413/250}/(2\pi)$. Two independent exact rational coverings certify the finite inequality behind the proof, while finite normal solves remain numerical evidence only. The coupled optimum and a full shifted-versus-centered comparison remain open; no material measurement or general thermodynamic transition is claimed.
 
@@ -115,3 +116,7 @@ printf 'PASS Tectonic (exit 0): %s/main.pdf\n' "$build_dir"
 Replay code, the finite Lean file, proof documentation, and the figure generator `paper/figures/build_figures.py` are licensed under Apache-2.0. The manuscript sources, bibliographies, PDFs, and PDF and PNG figure exports are licensed under CC-BY-4.0. See [LICENSE](LICENSE) for the exact paths.
 
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under D. Rens' direction and review.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
